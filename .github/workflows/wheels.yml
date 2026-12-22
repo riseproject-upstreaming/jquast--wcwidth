@@ -1,6 +1,7 @@
 name: Build Wheels
 
 on:
+  pull_request:
   push:
     # Release tags are bare versions; a 'v' prefix and a pre-release suffix match too.
     tags:
