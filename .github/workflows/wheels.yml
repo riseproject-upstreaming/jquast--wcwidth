@@ -39,10 +39,6 @@ jobs:
             archs: aarch64
           - os: ubuntu-24.04-riscv
             archs: riscv64
-          - os: macos-latest
-            archs: arm64
-          - os: macos-26-intel
-            archs: x86_64
           - os: windows-latest
             archs: AMD64 x86
           - os: windows-11-arm
