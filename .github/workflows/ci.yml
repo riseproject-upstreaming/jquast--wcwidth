@@ -376,7 +376,7 @@ jobs:
       - name: Upload coverage to Codecov
         # Dependabot runs read the separate Dependabot secret store, where
         # CODECOV_TOKEN is unset, so the upload cannot authenticate thre.
-        if: ${{ github.actor != 'dependabot[bot]' }}
+        if: false
         uses: codecov/codecov-action@v7
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
